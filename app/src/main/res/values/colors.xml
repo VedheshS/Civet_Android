@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App-Specific Colors -->
+    <color name="light_green">#E0F2E7</color> <!-- A light, nature-inspired green -->
+    <color name="dark_green">#388E3C</color> <!-- A darker green for contrast -->
+    <color name="card_background">#FFFFFF</color> <!-- White background for cards -->
+    <color name="sos_red">#D32F2F</color> <!-- Red for the SOS button (original) -->
+    <color name="card_light_blue">#BBDEFB</color> <!-- light blue for card -->
+    <color name="card_light_yellow">#FFF9C4</color> <!-- light yellow for card-->
+    <color name="card_light_orange">#FFE0B2</color> <!-- light orange for card-->
+    <color name="card_light_pink">#F8BBD0</color> <!-- light pink for card-->
+    <color name="card_light_green">#C8E6C9</color> <!-- light green for card-->
+    <color name="card_text_color">#212121</color>
+    <!-- dark grey for text -->
+    <color name="card_light_purple">#E1BEE7</color>
+ <!-- Light, muted green (original) -->
+    <!-- <color name="dark_green">#1B5E20</color> -->
+ <!-- White card background (original) -->
+    <!-- <color name="sos_red">#D50000</color> -->
+</resources>

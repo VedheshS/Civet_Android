@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "620620212187",
+    "project_id": "civet-d802a",
+    "storage_bucket": "civet-d802a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620620212187:android:710a1489d3735d19f7a9fe",
+        "android_client_info": {
+          "package_name": "com.example.civet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq6rQdkuy-31Arei6BcZl9yw0IWqN7MPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620620212187:android:428388bafdfafb80f7a9fe",
+        "android_client_info": {
+          "package_name": "com.example.civet1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq6rQdkuy-31Arei6BcZl9yw0IWqN7MPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

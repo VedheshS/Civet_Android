@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:spacing="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contact Snake Catcher / Bee Remover"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/btnCallSnakeCatcher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Snake Catcher" />
+
+        <Button
+            android:id="@+id/btnCallBeeRemover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Bee Remover" />
+
+        <Button
+            android:id="@+id/btnWhatsAppSnakeCatcher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Message Snake Catcher (WhatsApp)" />
+
+        <Button
+            android:id="@+id/btnWhatsAppBeeRemover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Message Bee Remover (WhatsApp)" />
+
+    </LinearLayout>
+</ScrollView>
